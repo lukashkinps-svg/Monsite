@@ -1,0 +1,131 @@
+/* ═══════════════════════════════════════
+COLORS OF THE SITE — modify these 5 lines!
+Use coolors.co to find your palette.
+════════════════════════════════════════ */
+:root {
+  --main: #2563eb;
+  --ground: #1e3a8a;
+  --accent: #10b981;
+  --background: #f0f4ff;
+  --text: #1e293b;
+}
+
+/* ─── RESET ─── */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ─── PAGE BODY ─── */
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--background);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* ─── HEADER ─── */
+header {
+  background-color: var(--main);
+  color: rgb(58, 10, 10);
+  padding: 28px 20px;
+  text-align: center;
+}
+header h1 {
+  font-size: 2rem;
+  margin-top: 10px;
+}
+header img {
+  max-height: 80px;
+  border-radius: 8px;
+}
+
+/* ─── NAVIGATION BAR ─── */
+nav {
+  background-color: var(--ground);
+  padding: 10px 20px;
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+}
+nav a {
+  color: rgb(4, 62, 100);
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  color: var(--accent);
+}
+
+/* ─── PRINCIPAL ZONE ─── */
+main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 26px 20px;
+}
+
+/* ─── SECTIONS ─── */
+section {
+  background-color: rgb(29, 155, 107);
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 22px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* ─── TITLES ─── */
+h2 {
+  color: var(--main);
+  border-left: 4px solid var(--accent);
+  padding-left: 12px;
+  margin-bottom: 12px;
+}
+p {
+  margin-bottom: 10px;
+}
+
+/* ─── IMAGES ─── */
+img {
+  max-width: 100%;
+  border-radius: 8px;
+  display: block;
+  margin: 12px auto;
+}
+
+/* ─── LISTS ─── */
+ul, ol {
+  padding-left: 20px;
+  margin: 8px 0;
+}
+a {
+  color: var(--main);
+}
+
+/* ─── TABLES ─── */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th {
+  background-color: var(--main);
+  color: rgb(214, 121, 121);
+  padding: 9px 13px;
+  text-align: left;
+}
+td {
+  padding: 8px 13px;
+  border-bottom: 1px solid #8a8d91;
+}
+tr:nth-child(even) td {
+  background-color: #a8a883;
+}
+
+/* ─── FOOTER ─── */
+footer {
+  background-color: var(--text);
+  color: white;
+  text-align: center;
+  padding: 18px;
+  margin-top: 36px;
+}
